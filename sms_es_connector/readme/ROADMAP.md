@@ -1,4 +1,6 @@
 .. _roadmap:
-Problemas conocidos / Hoja de ruta
 
-Esta sección se utiliza para enumerar las posibles mejoras futuras del módulo o problemas conocidos.
+Known Issues / Roadmap
+======================
+
+This section is used to list possible future improvements for the module or any known issues.

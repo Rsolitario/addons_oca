@@ -1,5 +1,7 @@
 .. _contributors:
-Colaboradores
 
-Nombre del Colaborador 1 email@ejemplo.com
-Nombre del Colaborador 2 email@ejemplo.com
+Contributors
+============
+
+* Contributor Name 1 <email@example.com>
+* Contributor Name 2 <email@example.com>

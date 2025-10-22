@@ -126,8 +126,8 @@ class SmsEsQueueJob(models.Model):
         Gestiona un fallo de envío, decide si reintentar o marcar como fallido.
         """
         error_message = (
-            f"Code: {error_info.get('code')} - Message: {
-                error_info.get('message')}"
+            f"Code: {error_info.get('code')} \
+                - Message: {error_info.get('message')}"
         )
 
         if job.retry_count < job.max_retries:

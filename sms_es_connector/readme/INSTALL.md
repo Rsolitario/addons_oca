@@ -1,9 +1,13 @@
 .. _installation:
-Instalación
 
-Para instalar el módulo, siga estos sencillos pasos:
-Acceda a su instancia de Odoo como administrador.
-Navegue al menú de Apps.
-En la barra de búsqueda, elimine el filtro "Apps" por defecto y busque "SMS España Connector".
-Cuando aparezca la tarjeta del módulo, haga clic en el botón Instalar.
-Una vez completada la instalación, aparecerá un nuevo menú principal llamado SMS Marketing en su panel de Odoo.
+Installation
+============
+
+To install this module, follow these simple steps:
+
+#. Log in to your Odoo instance as an administrator.
+#. Navigate to the **Apps** menu.
+#. In the search bar, remove the default "Apps" filter and search for "SMS España Connector".
+#. When the module card appears, click the **Install** button.
+
+Once the installation is complete, a new main menu named **SMS Marketing** will appear on your Odoo dashboard.
